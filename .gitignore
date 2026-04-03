@@ -1,0 +1,7 @@
+node_modules/
+dist/
+downloads/
+*.tsbuildinfo
+.DS_Store
+.env*
+.mcp.json
